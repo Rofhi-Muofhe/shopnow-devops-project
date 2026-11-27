@@ -37,3 +37,7 @@ jobs:
       # Run JavaScript syntax checks.
       - name: Run tests
         run: npm test --prefix app
+
+      # Build the Docker image
+      - name: Build Docker image
+        run: docker build -t shopnow-app:${{ github.sha }} .
